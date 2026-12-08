@@ -1,0 +1,39 @@
+/* Readability overrides for the umich-clean theme.
+   The theme sets body text to Roboto "lighter" (200–300), which washes out on projectors. */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap');
+
+/* Body text, lists, tables: regular weight instead of light */
+.reveal p,
+.reveal ul,
+.reveal ol,
+.reveal li,
+.reveal table th,
+.reveal table td,
+.reveal h3,
+#title-slide .title,
+#title-slide .subtitle {
+  font-weight: 400;
+}
+
+/* Slide titles a touch heavier */
+.reveal h2 {
+  font-weight: 500;
+}
+
+/* Bold text actually bold (theme only loads weights up to 400) */
+.reveal strong,
+.reveal b {
+  font-weight: 700;
+}
+
+/* Tables: slightly larger than the theme's 0.8em */
+.reveal table {
+  font-size: 0.85em;
+}
+
+/* Asides (bottom-of-slide citations): darker than Quarto's light grey */
+.reveal .slide aside,
+.reveal .slide div.aside {
+  color: #3d4a55;
+}

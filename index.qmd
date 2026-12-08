@@ -3,6 +3,7 @@ title: "**Missing the Train: Shinkansen Bypass and Political Alienation in Japan
 format:
   umich-clean-revealjs:
     embed-ressources: true
+    css: custom.css
 author:
   - name: Jozef Rivest
     orcid: 0000-0002-3195-3838
@@ -31,11 +32,11 @@ How does infrastructure create *winners* and *losers*, and what happens politica
 ::: {style="margin-top: 0.5em;"}
 | Literature | What it shows | Status | Key works |
 |:---|:---|:---|:---|
-| **Allocation** | Politicians target goods to electorally valuable places and favour **visible** projects | Well established | [[@mani_mukand07; @keefer_khemani05; @min15]]{style="font-size: 0.6em;"} |
-| **Political control** | Autocrats use infrastructure and redistribution to buy loyalty and contain unrest | Well established | [[@burgess_etal15; @wallace13; @hong_etal23]]{style="font-size: 0.6em;"} |
-| **Economic consequences** | Activity concentrates at the nodes, sometimes **at the expense** of the periphery | Well established | [[@faber14; @banerjee_etal20; @hiramatsu18a; @okamoto_sato21]]{style="font-size: 0.6em;"} |
-| **Political consequences:** infrastructure | Mostly historical or non-democratic | [Thin]{.alert} | [[@voigtlander_voth26; @pengl_etal26; @pruett24]]{style="font-size: 0.6em;"} |
-| **Political consequences:** "left behind" | Declining places turn against incumbents, but decline is **market-driven** and **populists are on the ballot** | Well established | [[@rodriguez-pose18; @dijkstra_etal20; @broz_etal21; @panunzi_etal24]]{style="font-size: 0.6em;"} |
+| **Allocation** | Politicians target goods to electorally valuable places and favour **visible** projects | Well established | [[@mani_mukand07; @keefer_khemani05; @min15]]{style="font-size: 0.7em;"} |
+| **Political control** | Autocrats use infrastructure and redistribution to buy loyalty and contain unrest | Well established | [[@burgess_etal15; @wallace13; @hong_etal23]]{style="font-size: 0.7em;"} |
+| **Economic consequences** | Activity concentrates at the nodes, sometimes **at the expense** of the periphery | Well established | [[@faber14; @banerjee_etal20; @hiramatsu18a; @okamoto_sato21]]{style="font-size: 0.7em;"} |
+| **Political consequences:** infrastructure | Mostly historical or non-democratic | [Thin]{.alert} | [[@voigtlander_voth26; @pengl_etal26; @pruett24]]{style="font-size: 0.7em;"} |
+| **Political consequences:** "left behind" | Declining places turn against incumbents, but decline is **market-driven** and **populists are on the ballot** | Well established | [[@rodriguez-pose18; @dijkstra_etal20; @broz_etal21; @panunzi_etal24]]{style="font-size: 0.7em;"} |
 
 : {tbl-colwidths="[22,38,14,26]"}
 :::
@@ -113,7 +114,7 @@ Personal networks and fiscal transfers keep the base in line
 
 ## Research question & hypotheses
 
-**Do voters punish governments for politically allocated losses, and where does loyalty hold?** [[@hirschman70; @horiuchi_etal15]]{style="font-size: 0.6em"}
+**Do voters punish governments for politically allocated losses, and where does loyalty hold?** [[@hirschman70; @horiuchi_etal15]]{style="font-size: 0.7em"}
 
 Case: being **bypassed** by the Shinkansen, a specific, visible, politically allocated loss
 
