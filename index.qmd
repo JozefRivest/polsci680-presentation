@@ -60,7 +60,7 @@ How does infrastructure create *winners* and *losers*, and what happens politica
 4. **Response depends on supply**: where populists exist, grievance goes to them; where they don't, punish the incumbent (*voice*) or withdraw (*exit*)
 
 ::: aside
-@faber14; @hiramatsu18a · @walsh12; @rodriguez-pose18; @dijkstra_etal20 · @catalinac16 · @hirschman70; @broz_etal21; @panunzi_etal24
+@faber14; @hiramatsu18a; @walsh12; @rodriguez-pose18; @dijkstra_etal20; @catalinac16; @hirschman70; @broz_etal21; @panunzi_etal24
 :::
 
 ::: {.notes}
