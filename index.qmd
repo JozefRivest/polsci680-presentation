@@ -1,6 +1,8 @@
 ---
 title: "**Missing the Train: Shinkansen Bypass and Political Alienation in Japan**"
-format: umich-clean-revealjs
+format:
+  umich-clean-revealjs:
+    embed-ressources: true
 author:
   - name: Jozef Rivest
     orcid: 0000-0002-3195-3838
