@@ -1,0 +1,42 @@
+\begin{table}[htbp]
+	\centering
+	\caption{Treatment Definition and Municipality Classification}
+	\label{tab:treatment}
+	\begin{tblr}{
+			colspec = {Q[l, 2.5cm] Q[l, 3.5cm] Q[l, 3.5cm] Q[l, 3cm]},
+			hlines,
+			vlines,
+			row{1} = {font=\bfseries, bg=gray!20},
+			row{2} = {bg=white},
+			row{3} = {bg=gray!5},
+			row{4} = {bg=white},
+			row{5} = {bg=gray!5},
+			cells = {valign=m},
+			rowsep = 4pt,
+		}
+		Category                                                                                     & Definition & Role in Design & Expected Effect \\
+		Connected                                                                                    &
+		Municipality contains at least one Shinkansen station                                        &
+		Treatment group --- infrastructure winners                                                   &
+		Positive economic outcomes; stable or increased LDP support                                                                                  \\
+		Bypassed                                                                                     &
+		Municipality lies along the Kagoshima Main Line corridor but received no station             &
+		Treatment group --- infrastructure losers (primary focus)                                    &
+		Negative economic outcomes; decreased LDP support and/or turnout                                                                             \\
+		Near-corridor                                                                                &
+		Municipality is geographically proximate to the line but was never a candidate for a station &
+		Control group --- placebo check                                                              &
+		No effect expected; used to verify that results are specific to corridor municipalities                                                      \\
+		Far                                                                                          &
+		Municipality located in eastern Kyus\-hu, away from the Shinkansen corridor                  &
+		Broader control group                                                                        &
+		No effect expected; captures prefecture-wide and national trends                                                                             \\
+	\end{tblr}
+	\begin{tablenotes}
+		\small
+		\item \textit{Notes:} Corridor municipalities are defined as those within a 10\,km buffer
+		of the Kagoshima Main Line, the conventional rail route that the Kyushu Shinkansen
+		parallels.
+	\end{tablenotes}
+\end{table}
+

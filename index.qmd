@@ -1,0 +1,321 @@
+---
+title: "**Missing the Train: Shinkansen Bypass and Political Alienation in Japan**"
+format: umich-clean-revealjs
+author:
+  - name: Jozef Rivest
+    orcid: 0000-0002-3195-3838
+    email: "`jrivest@umich.edu`"
+    affiliations: "Department of Political Science, University of Michigan"
+date: last-modified
+---
+
+## What we know (and don't) {style="font-size: 85%"}
+
+<!--
+OUTLINE — target 12–15 min, 12 slides.
+Rough time budget:
+  Puzzle & theory ............ 4 min  (slides 1–4)
+  Gag, case & evidence ....... 3 min  (slides 5–7)
+  Design ..................... 1.5 min (slide 8)
+  Grant activities ........... 3.5 min (slides 9–10)
+  Feedback & wrap-up ......... 2 min  (slides 11–12)
+Backup slides follow the references.
+-->
+
+How does infrastructure create *winners* and *losers*, and what happens politically **after** delivery?
+
+. . .
+
+::: {style="margin-top: 0.5em;"}
+| Literature | What it shows | Status | Key works |
+|:---|:---|:---|:---|
+| **Allocation** | Politicians target goods to electorally valuable places and favour **visible** projects | Well established | [[@mani_mukand07; @keefer_khemani05; @min15]]{style="font-size: 0.6em;"} |
+| **Political control** | Autocrats use infrastructure and redistribution to buy loyalty and contain unrest | Well established | [[@burgess_etal15; @wallace13; @hong_etal23]]{style="font-size: 0.6em;"} |
+| **Economic consequences** | Activity concentrates at the nodes, sometimes **at the expense** of the periphery | Well established | [[@faber14; @banerjee_etal20; @hiramatsu18a; @okamoto_sato21]]{style="font-size: 0.6em;"} |
+| **Political consequences:** infrastructure | Mostly historical or non-democratic | [Thin]{.alert} | [[@voigtlander_voth26; @pengl_etal26; @pruett24]]{style="font-size: 0.6em;"} |
+| **Political consequences:** "left behind" | Declining places turn against incumbents, but decline is **market-driven** and **populists are on the ballot** | Well established | [[@rodriguez-pose18; @dijkstra_etal20; @broz_etal21; @panunzi_etal24]]{style="font-size: 0.6em;"} |
+
+: {tbl-colwidths="[22,38,14,26]"}
+:::
+
+::: {.notes}
+- Opening question: what happens once the good has been delivered?
+- Allocation: "to whom, where, how" is the well-trodden question; I take it as given
+- Economics already shows losers exist: Faber, peripheral counties lose industrial output once connected
+- Hiramatsu = simulations (model-dependent); Okamoto & Sato = land prices (wrong estimand)
+- Infrastructure & politics: historical/colonial, non-democratic, connected vs. unconnected
+- Left behind: decline is market-driven (deindustrialization, trade, ageing) → no obvious culprit; even trade-shock studies (China shock) have no one *deciding* the loss
+- Bypass is a government decision → voters have a direct target for blame (theory step 3)
+- My contribution: winners vs. losers along the *same* line, in a democracy
+:::
+
+## Theory: from bypass to alienation
+
+1. **Relative loss**: activity concentrates around nodes; bypassed areas watch their neighbours gain
+2. **Place-based grievance**: the loss is read as "decision-makers ignore places like ours"
+3. **Attribution**: because placement is political, the grievance has a target: the party that allocated
+4. **Response depends on supply**: where populists exist, grievance goes to them; where they don't, punish the incumbent (*voice*) or withdraw (*exit*)
+
+::: aside
+@faber14; @hiramatsu18a · @walsh12; @rodriguez-pose18; @dijkstra_etal20 · @catalinac16 · @hirschman70; @broz_etal21; @panunzi_etal24
+:::
+
+::: {.notes}
+- Step 2 is the missing link in "left behind" accounts: grievance is about *place*, not just individual income (Cramer's rural consciousness)
+- Step 3 is where allocation matters for me: only as a reason voters blame someone, not as the question
+- Under SNTV, Shinkansen stations were classic personal-vote pork → strong expectations of delivery; post-1994 reform shifts this (Catalinac)
+- Step 4: the populism literature gives the demand side; Japan removes the supply side
+- Grievance needs a shared local identity → sets up H2: intact (non-merged) municipalities should respond more
+:::
+
+## Japan as a hard case: when the losers are the incumbent's base
+
+Rural areas are the LDP's **core base**, held through clientelism and pork
+
+. . .
+
+No populist parties at the national level until 2022
+
+. . .
+
+High-speed rail **rewards the cities**: stations go to the largest nodes
+
+. . .
+
+::: {.columns}
+::: {.column width="50%"}
+#### Voice or exit?
+
+The base defects or stays home: a left-behind backlash against its own patron
+:::
+
+::: {.column width="50%"}
+#### Or loyalty?
+
+Personal networks and fiscal transfers keep the base in line
+:::
+:::
+
+::: aside
+@scheiner06; @smith18; @catalinac16; @yoshida20
+:::
+
+::: {.notes}
+- Unlike Europe/US, the left-behind are the incumbent's *own* base, and no populist outlet existed until Sanseito (2022) → a sharp test of attribution
+- Post-1994 reform weakened incentives to target pork at rural areas (Catalinac) → base expectations go unmet
+- Loyalty runs through kōenkai and dynasties (Smith); mergers dismantle these local networks → H2
+- Past pork cuts both ways → H3
+  - **Buffering**: accumulated goodwill, ongoing transfers, credible future compensation (a road instead of a station) → bypass is one loss in a relationship that still pays
+  - **Betrayal**: deprivation is relative to expectations; the most-rewarded places expect the most → bypass breaks an implicit deal
+:::
+
+## Research question & hypotheses
+
+**Do voters punish governments for politically allocated losses, and where does loyalty hold?** [[@hirschman70; @horiuchi_etal15]]{style="font-size: 0.6em"}
+
+Case: being **bypassed** by the Shinkansen, a specific, visible, politically allocated loss
+
+| | Response | Prediction (bypassed vs. connected) |
+|:--|:--|:--|
+| **H1a** | Voice | ↓ LDP vote share |
+| **H1b** | Exit | ↓ Turnout |
+| **H2** | Networks | Effects larger in **non-merged** municipalities |
+| **H3** | Clientelist history | **Buffering:** smaller effects where past pork was high · **Betrayal:** larger effects |
+
+::: {.notes}
+- Exit can leave LDP share of votes cast unchanged → also measure LDP share of *registered* voters
+- H2: intact local networks → relative deprivation more salient
+- H3 makes loyalty conditional: who stays loyal depends on what the LDP delivered before
+- Either result is informative: clientelism shields incumbents from left-behind grievance (buffering), or it raises expectations that make the grievance worse (betrayal)
+- H2 and H3 share a mechanism: H2 = is the kōenkai/pork network intact? H3 = how much has it delivered?
+- Funding hook: vote data cannot tell buffering from betrayal, or who voters blame → that is what the grant pays for
+:::
+
+## Who's waiting for the train?
+
+::: {.r-stack}
+![](Figures/gag-1.jpg){height="580px"}
+
+![](Figures/gag-2.jpg){.fragment height="580px"}
+
+![](Figures/gag-3.jpg){.fragment height="580px"}
+:::
+
+## Case: the Kyushu Shinkansen
+
+::: {.columns}
+::: {.column width="50%"}
+- **Staggered** openings: 2004 (south) · 2011 (north) · 2022 (Nishi-Kyushu)
+- Four groups of municipalities
+  - **Connected**: has a station
+  - [**Bypassed**]{.alert}: on the corridor, no station
+  - **Near-corridor**: close, never a candidate
+  - **Far**: eastern Kyushu
+
+. . .
+
+#### Bypass creates **variation in relative deprivation** within the corridor
+:::
+
+::: {.column width="50%"}
+![](Figures/kyushu-shinkansen-map.png){height="560px" fig-align="center"}
+:::
+:::
+
+::: {.notes}
+- 2004: Shin-Yatsushiro–Kagoshima-Chūō; 2011: Hakata–Shin-Yatsushiro; 2022: Takeo-Onsen–Nagasaki
+- Trains do not stop in every city; connected cities gain activity and population
+:::
+
+## Evidence to date: LDP vote share and margin around opening
+
+::: {.columns}
+::: {.column width="50%"}
+![](Figures/event_vote_share.png)
+:::
+
+::: {.column width="50%"}
+![](Figures/event_vote_margin.png)
+:::
+:::
+
+- Municipalities, SMD, 1996--2024
+- No visible gap between bypassed and connected *yet*
+- [Pre-trends]{.alert} against the far group → choosing the comparison is the open question
+
+::: {.notes}
+- Sun & Abraham; municipalities harmonized to 2024 boundaries; comparison = far municipalities
+- Descriptive first look, not a test of H1–H3
+- Vote share: long leads (−6 to −9) come only from the latest cohort → few units, fragile
+- Margin: falls in *both* groups from well before opening → corridor and far group diverging, not an opening effect
+- Next: H2 and H3 splits; exit outcomes (LDP ÷ registered, turnout); bypassed vs. connected *within* the corridor
+:::
+
+## Design {.smaller}
+
+**Staggered difference-in-differences** [@sun_abraham21]: bypassed vs. connected, before vs. after their segment opens
+
+::: {.columns}
+::: {.column width="50%"}
+#### Data
+
+- Municipal electoral data, 1996--2024, harmonized to 2024 boundaries
+- Moderators: merger status (H2), pre-opening pork per capita (H3)
+:::
+
+::: {.column width="50%"}
+#### Outcomes
+
+- **Voice**: LDP votes ÷ votes cast
+- **Exit**: LDP votes ÷ registered voters, turnout
+:::
+:::
+
+::: aside
+Post-1994 electoral system only [@catalinac16; @catalinac18]
+:::
+
+::: {.notes}
+- Why 1996: post-1994 reform (SNTV → MMM); voters and parties changed behavior
+- SMD: coalition seat-sharing → no LDP candidate in some districts; PR tier as a check (every voter can vote LDP)
+- If stations went to LDP strongholds, connected vs. bypassed already differ in LDP trajectory → check pre-opening LDP trends explicitly
+- Simulated counterfactual routes = companion methods paper (Borusyak & Hull: non-random exposure to an exogenous shock) → needs the computing budget
+- Estimand is *relative* (bypassed vs. connected), not bypass vs. no Shinkansen
+:::
+
+## Threats to validity {.smaller}
+
+Multiple time-series with switching replications: staggered openings let each cohort serve as a comparison for the others [@campbell_stanley63; @trochim_donnelly06; @trochim_donnelly06a]
+
+| | Threat | Here | Ruled out by |
+|:---|:---|:---|:---|
+| **Internal** | Selection | Stations placed politically | *Design:* within-corridor comparison · *Analysis:* simulated routes |
+| | Selection × maturation | Ageing, depopulation; pre-trends vs. far group | *Design:* multiple pre-periods (event-study leads) |
+| | Selection × history | 2009 DPJ wave; Heisei mergers | *Design:* staggered openings · *Observation:* fieldwork on local events |
+| | Regression | Strongholds drift back to the mean | *Design:* long pre-period · *Analysis:* trends, not levels |
+| | Instrumentation | Redistricting; no LDP candidate | *Observation:* PR tier · *Analysis:* district FE by map period |
+| | Mortality | Out-migration changes who votes | *Analysis:* age decomposition |
+| **External** | Selection × X | Kyushu: peripheral, depopulating | *Design:* other Shinkansen lines |
+| | Multiple-treatment interference | Station + conventional-line cuts + mergers | *Observation:* fieldwork on other channels |
+
+: {tbl-colwidths="[11,22,28,39]"}
+
+**Pattern matching:** predicted ordering of effects, bypassed > near-corridor > far
+
+::: {.notes}
+- Trochim & Donnelly (p. 228): nonequivalent groups designs are "a type of political allocation" → the design's weakness is my theory's mechanism
+- Selection × maturation (C&S's main threat for Design 10): the LDP margin falls in both groups before opening; Design 14 controls it because differential rates "show up in the pre-X Os"
+- Selection × history: 2009 is +1 for the 2004 cohort but −1 for the 2011 cohort
+- Trochim & Donnelly ch. 9: five ways to rule out a threat (argument, observation, design, analysis, prevention); design is strongest, argument weakest → nothing here rests on argument alone
+- Regression: bypassed vote-share leads start high and drift to zero → Trochim's "selection-regression" outcome
+- Pattern matching (Trochim's NEDV logic): a predicted pattern across groups is harder to explain away than one coefficient; effects should track how much a town expected a station
+- Spillovers (SUTVA): distance-to-station gradients
+:::
+
+## What the grant funds {.smaller}
+
+::: {.columns}
+::: {.column width="48%"}
+#### Data & computing (Year 3)
+
+- **Data**: gathering, cleaning, and processing data on votes and municipalities' characteristics
+- **Simulations**: run simulations following @borusyak_hull23 to model the unknown assignment function, given building plans, political incentives, and geographic constraints
+- Bayesian hierarchical models for H2/H3
+- **Purpose:** identification and heterogeneity with few units
+:::
+
+::: {.column width="48%"}
+#### Fieldwork in Japan (Year 4)
+
+- **Sites**: matched bypassed–connected pairs, stratified by merger (H2) × past pork (H3)
+- **Interviews**: municipal officials, local LDP assembly members & kōenkai, station-attraction campaigns, business associations
+- **Archives**: station-siting petitions, assembly minutes, regional press
+- **Purpose:** test the design's assumptions [@seawright21]: what bypass means, what a lost vote means, other channels, spillovers, and why effects differ (H2/H3)
+:::
+:::
+
+::: {.notes}
+- Stratification = a 2 × 2 grid (merged / not merged × low / high pork), one pair per cell at minimum
+- Station-attraction campaigns (kisei dōmei): show what towns expected and who they lobbied
+- Bayesian: few bypassed towns per H2/H3 cell → partial pooling instead of noisy subgroup estimates
+- Simulation: many alternative routes over a terrain surface → expected exposure for each municipality
+- Trochim & Donnelly ch. 9: in a nonequivalent groups design the assignment function is unknown and must be modelled → that is what the simulation does
+- Seawright: integrative multi-method design; the DiD makes the causal inference, fieldwork tests its assumptions (meaning of the treatment, outcome measurement, exhaustiveness, SUTVA, moderation); not triangulation, not mediation
+- Humphreys & Jacobs (via Seawright): within-case analysis of one case can be worth more than one more case in the regression → matters with few bypassed towns
+- Few units + many subgroups → low power and fishing (Trochim's conclusion validity) → Bayesian partial pooling
+:::
+
+## Feedback wanted
+
+1. **Comparison group**: far municipalities, or only within the corridor?
+2. **Past pork**: which measure best captures "historically rewarded"?
+3. **Fieldwork sites**: is the merger × pork stratification feasible with the corridor's municipalities?
+4. **Outcome**: SMD or PR vote share as the main measure?
+
+## Takeaways
+
+Infrastructure creates **losers**, and when a political decision creates them, voters have someone to blame
+
+::: {.columns}
+::: {.column width="50%"}
+#### Votes
+
+Staggered DiD on 30 years of municipal data: *whether* bypass alienates
+:::
+
+::: {.column width="50%"}
+#### Fieldwork
+
+Interviews and archives in Kyushu: test what the votes *assume*, and why effects differ
+:::
+:::
+
+. . .
+
+**Scope:** a dominant party with no populist outlet → extensions to other high-speed rail networks and to the Sanseito vote after 2022
+
+## References {.smaller}
+
+::: {#refs}
+:::
+
